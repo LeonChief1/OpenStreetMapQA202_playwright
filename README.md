@@ -1,4 +1,4 @@
-# OpenStreetMapQA202_protei
+# OpenStreetMapQA202_playwright
 
 ### Шаги
 1. Склонировать проект `https://github.com/LeonChief1/OpenStreetMapQA202_playwright.git
